@@ -82,7 +82,9 @@
 
 ## 応援
 
-チップは任意です（Ko-fi）。無料のツールを出し続け、直し続けるための支えになります。
+Folder Image Gallery が役に立てたら嬉しいです。
+
+気に入っていただけたら、Ko-fi からコーヒーを一杯おごってもらえると励みになります。いただいた応援は、プラグイン開発に役立たせていただきます。
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/unagitech)
 
